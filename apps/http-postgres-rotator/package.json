@@ -20,7 +20,7 @@
   "dependencies": {
     "@dopplerhq/agent-core": "workspace:*",
     "@dopplerhq/postgres-rotator": "workspace:*",
-    "express": "^5.2.1"
+    "express": "^5.3.0"
   },
   "secretAgentMeta": {
     "platform": "gcp"
