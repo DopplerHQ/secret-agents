@@ -16,6 +16,6 @@
   "license": "Apache-2.0",
   "dependencies": {
     "jose": "^4.11.0",
-    "zod": "^3.17.3"
+    "zod": "^4.6.7"
   }
 }
