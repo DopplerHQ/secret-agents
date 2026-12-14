@@ -4,3 +4,6 @@ packages:
   - rotators/*
   - apps/*
   - utils/*
+
+overrides:
+  glob: ^14.0.6
