@@ -17,7 +17,7 @@
   "dependencies": {
     "@dopplerhq/agent-core": "workspace:*",
     "mysql2": "^3.12.0",
-    "zod": "^3.17.3"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@types/mysql": "^2.15.21"

@@ -15,7 +15,7 @@
   "author": "",
   "license": "Apache-2.0",
   "devDependencies": {
-    "typescript": "^4.6.4"
+    "typescript": "^5.9.3"
   },
   "dependencies": {
     "@dopplerhq/agent-core": "workspace:*",
